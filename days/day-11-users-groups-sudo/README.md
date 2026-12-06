@@ -10,7 +10,7 @@ Understand Linux user identity, primary and secondary groups, elevated privilege
 
 ## Learn
 - 📖 [Linux Journey: Users and Groups](https://linuxjourney.com/lesson/users-and-groups) — How Linux identifies users by UID, groups by GID, and where account data is stored.
-- 📖 [Linux Journey: Sudo Privileges](https://linuxjourney.com/lesson/sudo) — Understanding root privilege delegation without sharing root account passwords.
+- 📖 [Linux Journey: Sudo Privileges](https://labex.io/linuxjourney/courses/user-management) — Understanding root privilege delegation without sharing root account passwords.
 - 📖 [Ubuntu Tutorials: Managing Users](https://ubuntu.com/tutorials/command-line-for-beginners#4-file-permissions) — Basic user management commands in Ubuntu and Debian-based systems.
 
 ## Do
